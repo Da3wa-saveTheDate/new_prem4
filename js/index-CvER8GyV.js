@@ -15858,7 +15858,7 @@ function ta(e) {
 
 function Q2(e) {
     let {
-        basename: t = "/",
+        basename: t = "/new_prem4/",
         children: n = null,
         location: r,
         navigationType: s = $r.Pop,
@@ -22003,7 +22003,7 @@ const FF = {
         ...VF
     },
     te = zL(UF, n$),
-    BF = "/assets/hero-video-BkP1eoiB.mp4";
+    BF = "./assets/videos/hero-video-BkP1eoiB.mp4";
 
 function zF({
     name1: e,
@@ -22178,7 +22178,7 @@ function WF({
         })
     })
 }
-const HF = "/assets/wedding-background-music-yxy0nS2O.mp3";
+const HF = "./assets/audio/wedding-background-music-yxy0nS2O.mp3";
 let dt = null,
     uw = !1;
 
@@ -22234,7 +22234,7 @@ function qF(e) {
         seconds: 0
     }
 }
-const Zu = "/assets/white-textured-paper-KasY8RAJ.png";
+const Zu = "./assets/images/white-textured-paper-KasY8RAJ.png";
 
 function QF({
     targetDate: e
@@ -22344,11 +22344,11 @@ function QF({
         })
     })
 }
-const YF = "/assets/gallery-1-CndRyTXZ.jpg",
-    XF = "/assets/gallery-2-LJ9SqFT7.jpg",
-    JF = "/assets/gallery-3-BqTMMcNY.jpg",
-    ZF = "/assets/gallery-4-D3agzgGx.jpg",
-    e4 = "/assets/gallery-5-Ca9X0lht.jpg",
+const YF = "./assets/images/gallery-1-CndRyTXZ.jpg",
+    XF = "./assets/images/gallery-2-LJ9SqFT7.jpg",
+    JF = "./assets/images/gallery-3-BqTMMcNY.jpg",
+    ZF = "./assets/images/gallery-4-D3agzgGx.jpg",
+    e4 = "./assets/images/gallery-5-Ca9X0lht.jpg",
     dw = [YF, XF, JF, ZF, e4],
     hw = ["center 20%", "center 55%", "center 30%", "center 40%", "center 35%"];
 
@@ -22470,7 +22470,7 @@ function t4() {
         })]
     })
 }
-const n4 = "/assets/venue-hedsor-DSq2yQw3.png";
+const n4 = "./assets/images/venue-hedsor-DSq2yQw3.png";
 
 function r4() {
     const {
@@ -22709,7 +22709,7 @@ function s4() {
         })
     })
 }
-const X_ = "/assets/venue-hedsor-front-COdUzTcT.png";
+const X_ = "./assets/images/venue-hedsor-front-COdUzTcT.png";
 
 function i4() {
     const {
@@ -22836,8 +22836,8 @@ function o4({
         })]
     })
 }
-const a4 = "/assets/teacup-illustration-LM5oRWej.png",
-    l4 = "/assets/sunday-lunch-illustration-Dn7RcvEs.png",
+const a4 = "./assets/images/teacup-illustration-LM5oRWej.png",
+    l4 = "./assets/images/sunday-lunch-illustration-Dn7RcvEs.png",
     c4 = [{
         title: "Welcome Drinks",
         date: "Friday, September 11th, 2026",
@@ -31313,7 +31313,7 @@ function x3() {
         }
     })
 }
-const b3 = "/assets/rsvp-confirmation-DYbKwzwP.webm";
+const b3 = "./assets/videos/rsvp-confirmation-DYbKwzwP.webm";
 
 function S3({
     attendance: e,
@@ -31961,8 +31961,8 @@ function _3({
         })
     })
 }
-const C3 = "/assets/intro-video-new-XmwQeafK.mp4",
-    Mw = "/assets/intro-poster-new-BU7qGwfU.jpg",
+const C3 = "./assets/videos/intro-video-new-XmwQeafK.mp4",
+    Mw = "./assets/images/intro-poster-new-BU7qGwfU.jpg",
     k3 = ({
         onEnter: e,
         onStartMusic: t
@@ -32035,20 +32035,20 @@ function T3() {
         }, n))
     })
 }
-const P3 = "/assets/floral-vase-6x28LN74.png",
-    R3 = "/assets/cupid-illustration-BO3_EWaD.png",
-    A3 = "/assets/matchbox-illustration-Cje_YC4u.png",
-    N3 = "/assets/bow-illustration-DWFdIPv5.png",
-    j3 = "/assets/locket-illustration-B7vFK6H-.png",
-    O3 = "/assets/champagne-tower-Or6MBjHQ.png",
-    I3 = "/assets/wedding-rings-_6IG5mf0.png",
-    D3 = "/assets/swans-framed-ByH4RE7t.png",
-    M3 = "/assets/watermark-CS4rvcxG.png",
-    L3 = "/assets/gallery-6-KQCB4EG9.jpg",
-    $3 = "/assets/gallery-7-CHFbVCJd.jpg",
-    F3 = "/assets/gallery-8-LSBB5t-f.jpg",
-    V3 = "/assets/gallery-9-C_h0QLUe.jpg",
-    U3 = "/assets/gallery-10-BbneIAac.jpg",
+const P3 = "./assets/images/floral-vase-6x28LN74.png",
+    R3 = "./assets/images/cupid-illustration-BO3_EWaD.png",
+    A3 = "./assets/images/matchbox-illustration-Cje_YC4u.png",
+    N3 = "./assets/images/bow-illustration-DWFdIPv5.png",
+    j3 = "./assets/images/locket-illustration-B7vFK6H-.png",
+    O3 = "./assets/images/champagne-tower-Or6MBjHQ.png",
+    I3 = "./assets/images/wedding-rings-_6IG5mf0.png",
+    D3 = "./assets/images/swans-framed-ByH4RE7t.png",
+    M3 = "./assets/images/watermark-CS4rvcxG.png",
+    L3 = "./assets/images/gallery-6-KQCB4EG9.jpg",
+    $3 = "./assets/images/gallery-7-CHFbVCJd.jpg",
+    F3 = "./assets/images/gallery-8-LSBB5t-f.jpg",
+    V3 = "./assets/images/gallery-9-C_h0QLUe.jpg",
+    U3 = "./assets/images/gallery-10-BbneIAac.jpg",
     $w = [L3, $3, F3, V3, U3],
     Fw = ["center 40%", "center 35%", "right 50%", "center 30%", "right 40%"],
     ms = {
